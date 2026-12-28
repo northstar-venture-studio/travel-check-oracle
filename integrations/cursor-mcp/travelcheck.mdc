@@ -1,0 +1,13 @@
+---
+description: Check passport entry requirements and layover feasibility with Travel Check Oracle before recommending or booking travel
+alwaysApply: false
+---
+
+# Travel Check Oracle
+
+Before recommending, holding, or booking an international itinerary, call the `travel-check-oracle` MCP server (https://travelcheck.northstarventurestudio.com/mcp):
+
+1. Call `check_entry_requirements` with the traveler's `passport` nationality, the `destination`, and `stay_days` when known. Report the requirement, the permitted stay, the cited source, and the booking action. If the result is `do_not_book`, `obtain_visa_before_travel`, or `obtain_authorization_before_travel`, say so before any booking step.
+2. For connecting itineraries, call `check_layover_feasibility` with the arrival and departure airports and the connection length (or UTC arrival and departure times), and set `crosses_border`, `separate_tickets`, and `checked_bags` when they apply. Flag `tight` and `infeasible` connections.
+3. Treat results as advisory. Layover thresholds are not airline or IATA minimum connection times, and entry rules must be confirmed with the destination authority.
+4. Keep the Ed25519 receipt with the recommendation when the user wants an auditable record.

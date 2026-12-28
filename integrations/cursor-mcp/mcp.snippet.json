@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "travel-check-oracle": {
+      "url": "https://travelcheck.northstarventurestudio.com/mcp"
+    }
+  }
+}

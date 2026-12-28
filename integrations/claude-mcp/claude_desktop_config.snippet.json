@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "travel-check-oracle": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://travelcheck.northstarventurestudio.com/mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.northstar-venture-studio/travel-check-oracle",
+  "title": "Travel Check Oracle",
+  "description": "Pre-booking entry-requirement and layover checks for travel agents, with signed receipts.",
+  "repository": {
+    "url": "https://github.com/northstar-venture-studio/travel-check-oracle",
+    "source": "github"
+  },
+  "websiteUrl": "https://travelcheck.northstarventurestudio.com/llms.txt",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://travelcheck.northstarventurestudio.com/mcp"
+    }
+  ]
+}
