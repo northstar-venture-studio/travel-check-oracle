@@ -1,4 +1,6 @@
 # Travel Check Oracle
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-northstar-venture-studio-travel-check-oracle-b567a54e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-northstar-venture-studio-travel-check-oracle-b567a54e)
+
 
 Pre-booking checks for travel-booking agents. Travel Check Oracle answers two questions before an agent books:
 
