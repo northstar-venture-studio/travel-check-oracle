@@ -1,5 +1,7 @@
 # Travel Check Oracle
 
+**[Also available on Apify](https://apify.com/northstarventurestudio/travel-check-oracle)** — run this tool from Apify Store with a prefilled example, or connect to its MCP server using your Apify account.
+
 Pre-booking checks for travel-booking agents. Travel Check Oracle answers two questions before an agent books:
 
 - **`check_entry_requirements`**: what visa or entry requirement applies for a passport nationality entering a destination (visa-free days, ETA, e-visa, visa on arrival, embassy visa, banned), whether a planned stay exceeds the permitted visit, and the cited official source.
