@@ -1,4 +1,6 @@
 # Travel Check Oracle
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-northstar-venture-studio-travel-check-oracle-b567a54e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-northstar-venture-studio-travel-check-oracle-b567a54e)
+
 
 **[Also available on Apify](https://apify.com/northstarventurestudio/travel-check-oracle)** — run this tool from Apify Store with a prefilled example, or connect to its MCP server using your Apify account.
 
